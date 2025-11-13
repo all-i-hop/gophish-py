@@ -9,6 +9,15 @@ import random
 
 # --- CONFIGURATION ---
 GOPHISH_API_KEY = os.getenv('API_KEY')
+
+# Validate API key is set
+if not GOPHISH_API_KEY:
+    print("❌ Error: API_KEY environment variable is not set.")
+    print("\nPlease set your Gophish API key:")
+    print("  On macOS/Linux: export API_KEY='your_api_key_here'")
+    print("  On Windows: setx API_KEY \"your_api_key_here\"")
+    exit(1)
+
 GOPHISH_URL = 'https://127.0.0.1:3333'
 GOPHISH_UI_BASE_URL = 'https://127.0.0.1:3333'
 FOLDER_PATH = './output'
