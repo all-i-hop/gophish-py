@@ -35,7 +35,7 @@ This Python script provides a command-line interface (CLI) to automate the creat
 2.  **Install Dependencies**
     The script requires the `pandas` and `requests` libraries.
     ```bash
-    pip install pandas requests
+    pip install -r requirements.txt
     ```
 
 3.  **Set Environment Variable**
@@ -112,7 +112,7 @@ Jane,Smith,jane.s@example.com,Project Manager
 Run the script from your terminal to bring up the main menu:
 
 ```bash
-python main.py
+python gophish.py
 ```
 
 ### Main Menu Options
